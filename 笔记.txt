@@ -1,0 +1,3 @@
+pip install -r requirements.txt
+把训练出来的lgb_model.mqh
+放在include哪里
